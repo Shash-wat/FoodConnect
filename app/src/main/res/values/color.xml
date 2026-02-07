@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (A professional, sleek slate-blue) -->
+    <color name="primary">#264653</color>
+    <color name="primary_dark">#1A3038</color>
+    <color name="primary_light">#3C6E80</color>
+
+    <!-- Secondary/Accent Colors (A vibrant coral for contrast) -->
+    <color name="secondary">#E76F51</color>
+    <color name="secondary_dark">#D85A3B</color>
+    <color name="secondary_light">#F08A70</color>
+
+    <!-- Neutral Colors -->
+    <color name="gray_900">#111827</color>
+    <color name="gray_700">#374151</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_300">#D1D5DB</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_50">#F9FAFB</color>
+
+    <!-- Semantic Colors -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#1F2937</color>
+    <color name="on_surface">#1F2937</color>
+
+    <!-- Status Colors -->
+    <color name="success">#2A9D8F</color>
+    <color name="error">#E63946</color>
+    <color name="warning">#F4A261</color>
+    <color name="info">#3B82F6</color>
+
+    <!-- App-specific theme colors (mapped to the new palette) -->
+    <color name="colorPrimary">@color/primary</color>
+    <color name="colorBackground">@color/background</color>
+
+    <!-- Legacy Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

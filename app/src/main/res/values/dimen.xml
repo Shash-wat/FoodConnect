@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing - Modular Scale (4dp base) -->
+    <dimen name="spacing_2">2dp</dimen>
+    <dimen name="spacing_4">4dp</dimen>
+    <dimen name="spacing_8">8dp</dimen>
+    <dimen name="spacing_12">12dp</dimen>
+    <dimen name="spacing_16">16dp</dimen>
+    <dimen name="spacing_20">20dp</dimen>
+    <dimen name="spacing_24">24dp</dimen>
+    <dimen name="spacing_28">28dp</dimen>
+    <dimen name="spacing_32">32dp</dimen>
+    <dimen name="spacing_40">40dp</dimen>
+    <dimen name="spacing_48">48dp</dimen>
+    <dimen name="spacing_80">80dp</dimen>
+
+    <!-- Padding & Margin -->
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_xlarge">32dp</dimen>
+
+    <!-- Corner Radius -->
+    <dimen name="corner_radius_small">4dp</dimen>
+    <dimen name="corner_radius_medium">8dp</dimen>
+    <dimen name="corner_radius_large">12dp</dimen>
+    <dimen name="corner_radius_extra_large">16dp</dimen>
+    <dimen name="corner_radius_full">24dp</dimen>
+
+    <!-- Typography Sizes -->
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_title">18sp</dimen>
+    <dimen name="text_size_headline">20sp</dimen>
+    <dimen name="text_size_display_small">24sp</dimen>
+    <dimen name="text_size_display_medium">28sp</dimen>
+    <dimen name="text_size_display_large">32sp</dimen>
+
+    <!-- Line Heights -->
+    <dimen name="line_height_tight">1.2</dimen>
+    <dimen name="line_height_normal">1.5</dimen>
+    <dimen name="line_height_relaxed">1.6</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_height_small">40dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="icon_size_small">20dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_xlarge">48dp</dimen>
+
+    <!-- Toolbar -->
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="toolbar_elevation">4dp</dimen>
+
+    <!-- Card & Surface -->
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+    <dimen name="surface_elevation">1dp</dimen>
+
+    <!-- Images & Thumbnails -->
+    <dimen name="image_thumbnail_small">48dp</dimen>
+    <dimen name="image_thumbnail_medium">80dp</dimen>
+    <dimen name="image_thumbnail_large">120dp</dimen>
+    <dimen name="avatar_size_small">32dp</dimen>
+    <dimen name="avatar_size_medium">48dp</dimen>
+    <dimen name="avatar_size_large">64dp</dimen>
+
+    <!-- Header Section Heights -->
+    <dimen name="header_height_small">120dp</dimen>
+    <dimen name="header_height_medium">160dp</dimen>
+    <dimen name="header_height_large">200dp</dimen>
+    <dimen name="hero_height">240dp</dimen>
+
+    <!-- FAB -->
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_size_extended">56dp</dimen>
+    <dimen name="fab_margin_end">16dp</dimen>
+    <dimen name="fab_margin_bottom">24dp</dimen>
+
+    <!-- Divider -->
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="divider_margin_vertical">16dp</dimen>
+
+    <!-- Max Width for Tablets -->
+    <dimen name="max_content_width">600dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_headline_large">32sp</dimen>
+    <dimen name="text_size_body_large">18sp</dimen>
+    <dimen name="text_size_body_medium">16sp</dimen>
+    <dimen name="text_size_body_small">14sp</dimen>
+
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_small">12dp</dimen>
+
+    <!-- Specific Component Dimensions -->
+    <dimen name="profile_avatar_size">80dp</dimen>
+    <dimen name="profile_button_margin_top">32dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_large_header">20sp</dimen>
+    <!-- Button Heights -->
+    <dimen name="button_height_medium">48dp</dimen>
+</resources>

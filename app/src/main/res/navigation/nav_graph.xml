@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.app.foodconnect.SplashFragment"
+        android:label="@string/title_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_donorDashboardFragment"
+            app:destination="@id/donorDashboardFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_recipientDashboardFragment"
+            app:destination="@id/recipientDashboardFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_landingFragment"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/landingFragment"
+        android:name="com.app.foodconnect.LandingFragment"
+        android:label="@string/title_landing_page"
+        tools:layout="@layout/fragment_landing" >
+        <action
+            android:id="@+id/action_landingFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_landingFragment_to_aboutUsFragment"
+            app:destination="@id/aboutUsFragment" />
+        <action
+            android:id="@+id/action_landingFragment_to_contactUsFragment"
+            app:destination="@id/contactUsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutUsFragment"
+        android:name="com.app.foodconnect.AboutUsFragment"
+        android:label="@string/title_about_us"
+        tools:layout="@layout/fragment_about_us" />
+
+    <fragment
+        android:id="@+id/contactUsFragment"
+        android:name="com.app.foodconnect.ContactUsFragment"
+        android:label="@string/title_contact_us"
+        tools:layout="@layout/fragment_contact_us" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.app.foodconnect.LoginFragment"
+        android:label="@string/title_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_donorDashboardFragment"
+            app:destination="@id/donorDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_recipientDashboardFragment"
+            app:destination="@id/recipientDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.app.foodconnect.RegisterFragment"
+        android:label="@string/title_register"
+        tools:layout="@layout/fragment_register" >
+        <action
+            android:id="@+id/action_registerFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/donorDashboardFragment"
+        android:name="com.app.foodconnect.DonorDashboardFragment"
+        android:label="@string/title_donor_dashboard"
+        tools:layout="@layout/fragment_donor_dashboard" >
+        <action
+            android:id="@+id/action_donorDashboardFragment_to_addDonationFragment"
+            app:destination="@id/addDonationFragment" />
+        <action
+            android:id="@+id/action_donorDashboardFragment_to_landingFragment"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_donorDashboardFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_donorDashboardFragment_to_manageRequestsFragment"
+            app:destination="@id/manageRequestsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipientDashboardFragment"
+        android:name="com.app.foodconnect.RecipientDashboardFragment"
+        android:label="@string/title_recipient_dashboard"
+        tools:layout="@layout/fragment_recipient_dashboard" >
+        <action
+            android:id="@+id/action_recipientDashboardFragment_to_donationDetailFragment"
+            app:destination="@id/donationDetailFragment" />
+        <action
+            android:id="@+id/action_recipientDashboardFragment_to_landingFragment"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_recipientDashboardFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_recipientDashboardFragment_to_myRequestsFragment"
+            app:destination="@id/myRequestsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addDonationFragment"
+        android:name="com.app.foodconnect.AddDonationFragment"
+        android:label="@string/title_add_donation"
+        tools:layout="@layout/fragment_add_donation" >
+        <action
+            android:id="@+id/action_addDonationFragment_to_donorDashboardFragment"
+            app:destination="@id/donorDashboardFragment"
+            app:popUpTo="@id/donorDashboardFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_addDonationFragment_to_mapPickerFragment"
+            app:destination="@id/mapPickerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/donationDetailFragment"
+        android:name="com.app.foodconnect.DonationDetailFragment"
+        android:label="@string/title_donation_details"
+        tools:layout="@layout/fragment_donation_detail" >
+        <argument
+            android:name="donationId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_donationDetailFragment_to_recipientDashboardFragment"
+            app:destination="@id/recipientDashboardFragment"
+            app:popUpTo="@id/recipientDashboardFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.app.foodconnect.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/myRequestsFragment"
+        android:name="com.app.foodconnect.MyRequestsFragment"
+        android:label="@string/title_my_requests"
+        tools:layout="@layout/fragment_my_requests" />
+
+    <fragment
+        android:id="@+id/manageRequestsFragment"
+        android:name="com.app.foodconnect.ManageRequestsFragment"
+        android:label="@string/title_manage_donation"
+        tools:layout="@layout/fragment_manage_requests" >
+        <argument
+            android:name="donationId"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/mapPickerFragment"
+        android:name="com.app.foodconnect.MapPickerFragment"
+        android:label="Select Pickup Location"
+        tools:layout="@layout/fragment_map_picker" />
+</navigation>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+    ============================================
+    BASE APPLICATION THEME
+    ============================================
+    -->
+
+    <!-- This is the main theme for your app, inheriting from Material 3. -->
+    <style name="Base.Theme.FoodConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_dark</item>
+
+        <!-- Tertiary Colors (often used for accents) -->
+        <item name="colorTertiary">@color/info</item>
+
+        <!-- Background and Surface Colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+
+        <!-- Error Color -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status Bar Customization -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Final theme that your app uses. It inherits from the Base theme. -->
+    <style name="Theme.FoodConnect" parent="Base.Theme.FoodConnect" />
+
+
+    <!--
+    ============================================
+    CUSTOM COMPONENT AND TEXT STYLES
+    ============================================
+    -->
+
+    <!-- Custom Text Appearance Styles -->
+    <style name="TextAppearance.FoodConnect.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/on_background</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+
+    <style name="TextAppearance.FoodConnect.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/gray_700</item>
+    </style>
+
+    <!-- Custom Style for TextInputLayout -->
+    <style name="Widget.FoodConnect.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
+
+    <!-- Primary Filled Button Style -->
+    <style name="Widget.FoodConnect.Button" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Outlined Button Style -->
+    <style name="Widget.FoodConnect.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- THIS IS THE NEW STYLE YOU NEED TO ADD -->
+    <!-- Floating Action Button Style -->
+    <style name="Widget.FoodConnect.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/secondary</item> <!-- Using secondary color for accent -->
+        <item name="tint">@color/white</item> <!-- Sets the icon color to white -->
+    </style>
+
+</resources>

@@ -1,0 +1,296 @@
+<resources>
+    <string name="app_name">FoodConnect</string>
+
+    <string name="login_title">Welcome Back!</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button_text">Login</string>
+    <string name="login_register_prompt">Don\'t have an account?</string>
+    <string name="register_link_text">Register Here</string>
+
+    <string name="register_title">Create Your Account</string>
+    <string name="name_hint">Full Name or Restaurant Name</string>
+    <string name="register_button_text">Register</string>
+    <string name="register_user_type_prompt">I am a:</string>
+    <string name="user_type_donor">Donor (I want to give food)</string>
+    <string name="user_type_recipient">Recipient (I need food)</string>
+    <string name="register_login_prompt">Already have an account?</string>
+    <string name="login_link_text">Login Here</string>
+    <string name="add_donation_title">Post a New Donation</string>
+    <string name="food_title_hint">Food Title (e.g., "Leftover Pizza")</string>
+    <string name="description_hint">Description (e.g., "5 slices, veggie")</string>
+    <string name="quantity_hint">Quantity (e.g., "Feeds 2 people")</string>
+    <string name="pickup_location_hint">Pickup Location (e.g., "VIT Main Gate")</string>
+    <string name="save_donation_button_text">Post Donation</string>
+    <string name="donation_details_title">Donation Details</string>
+    <string name="posted_by_label">Posted By:</string>
+    <string name="description_label">Description:</string>
+    <string name="quantity_label">Quantity:</string>
+    <string name="pickup_location_label">Pickup At:</string>
+    <string name="claim_donation_button_text">Claim This Food</string>
+    <string name="recipient_dashboard_title">Available Food Near You</string>
+
+    <string name="title_splash">Loading...</string>
+    <string name="title_login">Login</string>
+    <string name="title_register">Create Account</string>
+    <string name="title_donor_dashboard">My Donations</string>
+    <string name="title_recipient_dashboard">Available Food</string>
+    <string name="title_add_donation">Post a Donation</string>
+    <string name="title_donation_details">Donation Details</string>
+
+    <!-- Landing Page -->
+    <string name="app_tagline">Connecting communities, reducing waste.</string>
+    <string name="button_food_donors">I\'m a Food Donor</string>
+    <string name="button_receivers">I\'m a Receiver</string>
+    <string name="button_about_us">About Us</string>
+    <string name="button_contact_us">Contact Us</string>
+
+    <!-- New Page Titles -->
+    <string name="title_landing_page">Welcome</string>
+    <string name="title_about_us">About FoodConnect</string>
+    <string name="title_contact_us">Contact Us</string>
+
+    <!-- About Us Page Content -->
+    <string name="about_us_text">
+        FoodConnect is a mobile application designed to combat food insecurity
+        by connecting surplus food providers with individuals and communities in need.
+        \n\nOur mission addresses the paradoxical challenge of food wastage alongside
+        food scarcity by offering a user-friendly platform. Donors, ranging from
+        restaurants to individuals, can easily post surplus food items.
+        Recipients, including shelters and community centers, can search for
+        available donations nearby.
+        \n\nBy leveraging technology and community engagement, FoodConnect aims
+        to create a more equitable and sustainable food ecosystem, redirecting
+        surplus food to alleviate hunger and reduce waste.
+    </string>
+    <string name="expires_at_hint">Expiration Date &amp; Time</string>
+    <!-- Contact Us Page Content -->
+    <string name="contact_us_text">
+        Have questions or feedback?\nWe\'d love to hear from you.
+        \n\nEmail us at:\nsupport@foodconnect.com
+        \n\nFollow us on social media:\n@FoodConnectApp
+    </string>
+    <string name="menu_profile">My Profile</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="title_profile">My Profile</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_save">Save Changes</string>
+    <string name="profile_full_name">Full Name</string>
+    <string name="profile_email">Email Address</string>
+    <string name="profile_update_success">Profile updated successfully!</string>
+    <string name="profile_update_fail">Error: Could not update profile.</string>
+    <string name="title_my_requests">My Requests</string>
+    <string name="title_manage_requests">Manage Requests</string>
+    <string name="button_request_food">Request This Food</string>
+    <string name="button_approve">Approve</string>
+    <string name="button_reject">Reject</string>
+    <string name="request_status_pending">Status: Pending</string>
+    <string name="request_status_approved">Status: Approved!</string>
+    <string name="request_status_rejected">Status: Rejected</string>
+    <string name="request_success">Request sent! Check "My Requests" for status.</string>
+    <string name="request_already_made">You have already requested this item.</string>
+    <string name="menu_my_requests">My Requests</string>
+    <string name="no_requests_found">You have not made any requests.</string>
+    <string name="no_pending_requests">No pending requests for this donation.</string>
+
+    <string name="title_manage_donation">Manage Donation</string>
+    <string name="pending_requests_label">Pending Requests:</string>
+    <string name="request_from">Request from: %s</string>
+    <string name="approve_success">Request Approved!</string>
+    <string name="reject_success">Request Rejected.</string>
+    <string name="donation_now_claimed">This donation is now marked as Claimed.</string>
+    <string name="donation_status">Status: %s</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+
+    <!-- General -->
+    <string name="welcome">Welcome</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="submit">Submit</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_with_email">Login with Email</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="choose_role">Choose Role</string>
+    <string name="donor">Donor</string>
+    <string name="recipient">Recipient</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Welcome to FoodConnect</string>
+    <string name="splash_subtitle">Connecting Donors with Those in Need</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Landing Page -->
+    <string name="landing_title">How It Works</string>
+    <string name="landing_subtitle">Join our community and make a difference</string>
+    <string name="donate_food">Donate Food</string>
+    <string name="donate_description">Share your excess food with those who need it</string>
+    <string name="receive_food">Receive Food</string>
+    <string name="receive_description">Find available food donations nearby</string>
+    <string name="track_impact">Track Impact</string>
+    <string name="track_description">See the difference you\'re making</string>
+    <string name="explore_now">Explore Now</string>
+
+    <!-- Donor Dashboard -->
+    <string name="donor_dashboard">My Donations</string>
+    <string name="add_new_donation">Add New Donation</string>
+    <string name="active_donations">Active Donations</string>
+    <string name="no_donations">No donations yet. Start sharing!</string>
+    <string name="donation_requests">Requests for Your Donations</string>
+
+    <!-- Add Donation -->
+    <string name="add_donation">Add Donation</string>
+    <string name="donation_title">Donation Title</string>
+    <string name="donation_description">Description</string>
+    <string name="quantity">Quantity</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="select_date">Select Date</string>
+    <string name="location">Location</string>
+    <string name="pick_location">Pick Location</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="food_type">Food Type</string>
+    <string name="category">Category</string>
+    <string name="vegetables">Vegetables</string>
+    <string name="fruits">Fruits</string>
+    <string name="grains">Grains</string>
+    <string name="dairy">Dairy</string>
+    <string name="cooked_meals">Cooked Meals</string>
+    <string name="other">Other</string>
+
+    <!-- Donation Detail -->
+    <string name="donation_details">Donation Details</string>
+    <string name="posted_by">Posted by</string>
+    <string name="available_quantity">Available Quantity</string>
+    <string name="expires">Expires</string>
+    <string name="pickup_location">Pickup Location</string>
+    <string name="request_donation">Request Donation</string>
+    <string name="mark_collected">Mark as Collected</string>
+    <string name="view_requests">View Requests</string>
+
+    <!-- Recipient Dashboard -->
+    <string name="recipient_dashboard">Find Food</string>
+    <string name="available_food">Available Food</string>
+    <string name="no_food_available">No food available nearby</string>
+    <string name="my_requests">My Requests</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="accepted_requests">Accepted Requests</string>
+
+    <!-- Manage Requests -->
+    <string name="manage_requests">Manage Requests</string>
+    <string name="recipient_name">Recipient Name</string>
+    <string name="request_message">Request Message</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="pending">Pending</string>
+    <string name="accepted">Accepted</string>
+    <string name="rejected">Rejected</string>
+
+    <!-- Profile -->
+    <string name="profile">My Profile</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="change_picture">Change Picture</string>
+    <string name="bio">Bio</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="postal_code">Postal Code</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="donations_given">Donations Given</string>
+    <string name="food_received">Food Received</string>
+    <string name="member_since">Member Since</string>
+    <string name="rating">Rating</string>
+
+    <!-- Map Picker -->
+    <string name="select_location">Select Location</string>
+    <string name="confirm_location">Confirm Location</string>
+
+    <!-- About Us -->
+    <string name="about_us">About Us</string>
+    <string name="about_title">About FoodConnect</string>
+    <string name="about_description">FoodConnect is a community-driven platform dedicated to reducing food waste and hunger. We connect food donors with recipients, creating a sustainable and compassionate food sharing network.</string>
+    <string name="our_mission">Our Mission</string>
+    <string name="mission_description">To reduce food waste and ensure food security by connecting generous donors with those in need.</string>
+    <string name="our_vision">Our Vision</string>
+    <string name="vision_description">A world where no food goes to waste and everyone has access to nutritious meals.</string>
+
+    <!-- Contact Us -->
+    <string name="contact_us">Contact Us</string>
+    <string name="get_in_touch">Get in Touch</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_phone">Phone</string>
+    <string name="contact_address">Address</string>
+    <string name="email_address">info@foodconnect.com</string>
+    <string name="phone_number">+91 8766545436</string>
+    <string name="physical_address">123 Community Street, City, State 12345</string>
+    <string name="send_message">Send Message</string>
+    <string name="message">Message</string>
+
+    <!-- Menu -->
+    <string name="menu_home">Home</string>
+    <string name="menu_donations">Donations</string>
+    <string name="menu_requests">Requests</string>
+    <string name="menu_about">About</string>
+    <string name="menu_contact">Contact</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_search">Search</string>
+
+    <!-- Status Messages -->
+    <string name="status_active">Active</string>
+    <string name="status_collected">Collected</string>
+    <string name="status_expired">Expired</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- Empty States -->
+    <string name="empty_donations">Start sharing food to help others</string>
+    <string name="empty_requests">You haven\'t made any requests yet</string>
+    <string name="empty_food">No food available in your area right now</string>
+
+    <!-- Validation & Errors -->
+    <string name="field_required">This field is required</string>
+    <string name="invalid_email">Please enter a valid email address</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="please_select_category">Please select a category</string>
+    <string name="please_select_location">Please select a location</string>
+
+    <!-- Success Messages -->
+    <string name="donation_added">Donation added successfully!</string>
+    <string name="profile_updated">Profile updated successfully!</string>
+    <string name="request_sent">Request sent successfully!</string>
+    <string name="request_approved">Request approved!</string>
+    <string name="request_rejected">Request rejected</string>
+
+    <string name="profile_avatar">User profile avatar</string>
+    <string name="profile_header">User Profile</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_app_logo">FoodConnect Logo</string>
+    <string name="content_description_user_avatar">User Avatar</string>
+    <string name="content_description_food_image">Food Image</string>
+    <string name="content_description_location_map">Location Map</string>
+    <string name="content_description_add_button">Add New Item</string>
+    <string name="content_description_delete_button">Delete Item</string>
+    <string name="content_description_edit_button">Edit Item</string>
+</resources>
